@@ -8,6 +8,7 @@ import org.jetbrains.annotations.ApiStatus;
 public record ImmutableFluidProperties(
         double motionScale,
         boolean canPushEntity,
+        boolean canSwim,
         boolean canDrown,
         float fallDistanceModifier,
         boolean canExtinguish,
@@ -18,7 +19,9 @@ public record ImmutableFluidProperties(
         PathType adjacentPathType,
         boolean canHydrate,
         int lightLevel,
-        int drag,
+        int density,
+        int temperature,
+        int viscosity,
         Rarity rarity,
         FluidSounds sounds,
         int tickDelay,

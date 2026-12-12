@@ -15,7 +15,6 @@ import java.util.function.Supplier;
 public class InternalFluidData implements FluidData {
 
     private Supplier<? extends FlowingFluid> still;
-    private Supplier<? extends FlowingFluid> flowing;
     private Supplier<? extends Item> bucket;
     private Supplier<? extends LiquidBlock> block;
 
@@ -55,11 +54,6 @@ public class InternalFluidData implements FluidData {
     }
 
     @Override
-    public Supplier<? extends FlowingFluid> flowing() {
-        return this.flowing;
-    }
-
-    @Override
     public Supplier<? extends Item> bucket() {
         return this.bucket;
     }
@@ -72,11 +66,6 @@ public class InternalFluidData implements FluidData {
     @Override
     public void setStill(Supplier<? extends FlowingFluid> still) {
         this.still = still;
-    }
-
-    @Override
-    public void setFlowing(Supplier<? extends FlowingFluid> flowing) {
-        this.flowing = flowing;
     }
 
     @Override
